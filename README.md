@@ -75,6 +75,6 @@
 
 ## 九、專題檔案
 
-`Fashion_MNIST_服飾影像辨識.ipynb`
+[點此查看 Fashion MNIST 完整程式](./Fashion_MNIST_服飾影像辨識.ipynb)
 
 本檔案包含完整的 Colab 程式碼及模型訓練、測試與預測流程。
