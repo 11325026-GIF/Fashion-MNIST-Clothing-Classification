@@ -49,15 +49,15 @@
 2. Dense：使用 128 個神經元，並採用 ReLU 激活函數。
 3. Dense：輸出 10 種服飾分類，使用 Softmax 激活函數。
 
-### 模型架構展示
-
-![模型架構](./images/2_模型架構.png.png)
-
 模型設定：
 - Optimizer：Adam
 - Loss：Sparse Categorical Crossentropy
 - Metrics：Accuracy
 - Epoch：5
+
+### 模型架構展示
+
+![模型架構](./images/2_模型架構.png.png)
 
 ## 六、實驗成果
 
